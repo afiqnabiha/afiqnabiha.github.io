@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ihda Nur Maulidia Hanum | Portofolio</title>
+<meta name="description" content="Portofolio Ihda Nur Maulidia Hanum, mahasiswa Teknik Informatika Udinus: web developer, data enthusiast, dan Bendahara Umum DPM FIK.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#db2777;--pink2:#f472b6;--soft:#fdf2f8;--ink:#1f2433;--mut:#6b7280;--card:#fff;--line:#f3d5e4}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+section{padding:80px 0}
+.alt{background:var(--soft)}
+h2{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:800;margin-bottom:8px}
+h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--pink),var(--pink2));margin-top:8px}
+.sub{color:var(--mut);margin:12px 0 32px;max-width:640px}
+nav{position:fixed;inset:0 0 auto;z-index:50;background:rgba(255,255,255,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;color:var(--pink);font-size:1.15rem}
+nav ul{display:flex;gap:24px;list-style:none;padding:0;font-size:.92rem;font-weight:600}
+nav ul a{padding:6px 0;border-bottom:2px solid transparent;transition:.2s}
+nav ul a:hover,nav ul a.on{color:var(--pink);border-color:var(--pink)}
+#burger{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:var(--pink)}
+.hero{padding:130px 0 80px;background:radial-gradient(circle at 85% 10%,#fbcfe8 0,transparent 45%),radial-gradient(circle at 0 90%,#fce7f3 0,transparent 40%)}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.tag{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--pink);font-weight:700;font-size:.8rem;padding:6px 14px;border-radius:99px}
+.hero h1{font-size:clamp(2.1rem,6vw,3.4rem);line-height:1.15;font-weight:800;margin:16px 0}
+.hero h1 span{background:linear-gradient(90deg,var(--pink),var(--pink2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);max-width:540px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{padding:12px 24px;border-radius:12px;font-weight:700;font-size:.95rem;border:2px solid var(--pink);transition:.25s;cursor:pointer;font-family:inherit}
+.btn.p{background:var(--pink);color:#fff;box-shadow:0 8px 20px -8px var(--pink)}
+.btn.p:hover{transform:translateY(-3px)}
+.btn.o{background:#fff;color:var(--pink)}
+.btn.o:hover{background:var(--soft)}
+.photo{position:relative;max-width:360px;margin:auto}
+.photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:28px;background:linear-gradient(135deg,var(--pink2),var(--pink));opacity:.35;transition:.4s}
+.photo:hover::before{inset:10px -10px -10px 10px}
+.photo img{position:relative;border-radius:28px;width:100%;aspect-ratio:4/5;object-fit:cover;box-shadow:0 20px 50px -20px rgba(219,39,119,.5)}
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px -22px var(--pink);border-color:var(--pink2)}
+.card h3{font-size:1.05rem;margin-bottom:6px}
+.card p,.card li{color:var(--mut);font-size:.92rem}
+.card ul{padding-left:18px;margin-top:8px}
+.meta{color:var(--pink);font-weight:700;font-size:.8rem}
+.tl{position:relative;padding-left:28px;border-left:3px solid var(--line)}
+.tl .card{margin-bottom:20px;position:relative}
+.tl .card::before{content:"";position:absolute;left:-39px;top:28px;width:15px;height:15px;border-radius:50%;background:var(--pink);border:3px solid #fff;box-shadow:0 0 0 2px var(--pink2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{background:var(--soft);color:var(--pink);border:1px solid var(--line);padding:5px 12px;border-radius:99px;font-size:.82rem;font-weight:600;transition:.2s}
+.chip:hover{background:var(--pink);color:#fff}
+.ach .num{font-size:2.2rem;font-weight:800;color:var(--pink);line-height:1.1}
+.thumb{aspect-ratio:16/10;border-radius:14px;margin-bottom:14px;overflow:hidden;background:linear-gradient(135deg,#fce7f3,#fbcfe8);display:grid;place-items:center;color:var(--pink);font-size:.8rem;font-weight:600}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.cert{cursor:zoom-in;padding:16px}
+.lb{position:fixed;inset:0;background:rgba(31,36,51,.85);display:none;place-items:center;z-index:100;padding:20px;cursor:zoom-out}
+.lb.on{display:grid}
+.lb img{max-height:90vh;border-radius:12px}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.contact a{display:flex;gap:14px;align-items:center}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:1.2rem;flex:none}
+footer{text-align:center;padding:28px;color:var(--mut);font-size:.85rem;border-top:1px solid var(--line)}
+.rv{opacity:0;transform:translateY(24px);transition:.7s}
+.rv.in{opacity:1;transform:none}
+/* admin */
+#adm{position:fixed;inset:0;z-index:120;background:rgba(31,36,51,.6);display:none;overflow:auto;padding:20px}
+#adm.on{display:block}
+.panel{background:#fff;max-width:620px;margin:20px auto;border-radius:20px;padding:24px}
+.panel h3{margin:18px 0 8px;color:var(--pink)}
+.panel input,.panel textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;margin-bottom:8px}
+.panel .row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.panel .x{background:none;border:0;color:#dc2626;cursor:pointer;font-weight:700}
+#msg{font-size:.85rem;color:var(--pink);min-height:20px}
+@media(max-width:820px){
+ .hero .wrap,.g2,.g3{grid-template-columns:1fr}
+ .hero{padding-top:100px}.photo{max-width:280px;order:-1}
+ #burger{display:block}
+ nav ul{position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;padding:16px 20px;gap:14px;border-bottom:1px solid var(--line);display:none}
+ nav ul.open{display:flex}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a href="#top" class="logo">Ihda<span style="color:var(--ink)">.</span>Hanum</a>
+<button id="burger" aria-label="Menu">☰</button>
+<ul id="menu"><li><a href="#about">Tentang</a></li><li><a href="#exp">Pengalaman</a></li><li><a href="#edu">Pendidikan</a></li><li><a href="#skills">Skill</a></li><li><a href="#ach">Prestasi</a></li><li><a href="#certs">Sertifikat</a></li><li><a href="#contact">Kontak</a></li></ul></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div>
+<span class="tag">✨ Terbuka untuk magang & kolaborasi</span>
+<h1>Halo, saya <span>Ihda Nur Maulidia Hanum</span></h1>
+<p id="headline">Mahasiswa Teknik Informatika yang adaptif dan solutif, berfokus pada pengembangan web, analisis data, dan pengelolaan proyek IT.</p>
+<div class="btns"><a class="btn p" href="#contact">Hubungi Saya</a><a class="btn o" href="#certs">Lihat Sertifikat</a></div>
+</div>
+<div class="photo"><img id="photo" src="profile.jpg" alt="Foto profil Ihda Nur Maulidia Hanum"></div>
+</div></header>
+
+<section id="about"><div class="wrap rv">
+<h2>Tentang Saya</h2>
+<p class="sub" id="about-text" style="max-width:780px">Mahasiswa Teknik Informatika yang adaptif dan solutif dengan pemahaman kuat dalam pengembangan perangkat lunak, analisis sistem, serta pengelolaan proyek IT. Memiliki pengalaman merancang aplikasi berbasis web dan menganalisis data untuk menyelesaikan permasalahan secara efisien. Mampu bekerja mandiri maupun berkolaborasi dalam tim, serta selalu berorientasi pada hasil dan pengembangan teknologi yang berdampak.</p>
+</div></section>
+
+<section id="exp" class="alt"><div class="wrap rv">
+<h2>Pengalaman</h2><p class="sub">Magang dan organisasi yang membentuk kemampuan teknis dan kepemimpinan saya.</p>
+<div class="tl">
+<div class="card"><span class="meta">Jan 2026 - Mei 2026</span><h3>Magang Satker TIK, Polda Jawa Tengah</h3><p>Merancang dan membangun SIMAGANG (Sistem Informasi Magang) untuk digitalisasi proses operasional magang.</p>
+<ul><li>Frontend responsif dengan React 19, TypeScript, dan Feature-Driven Architecture.</li><li>RESTful API Laravel 12 dengan multi-role authentication (admin, pembimbing, peserta).</li><li>Validasi data sisi client dengan React Hook Form dan Zod.</li><li>AI Chatbot berbasis Retrieval-Augmented Generation (RAG) untuk layanan informasi otomatis.</li><li>Executive Summary dan integrasi Geocoding untuk pemetaan data magang real-time.</li></ul></div>
+<div class="card"><span class="meta">Agu 2025 - Agu 2026</span><h3>Bendahara Umum, DPM FIK Udinus</h3><p>Mengelola seluruh alur kas organisasi: pemasukan, pengeluaran, perencanaan anggaran tahunan, dan laporan untuk seluruh anggota. Mengawasi penggunaan dana agar sesuai RAB setiap program kerja.</p></div>
+</div></div></section>
+
+<section id="edu"><div class="wrap rv">
+<h2>Pendidikan</h2><p class="sub">Perjalanan akademik dan kegiatan pengembangan diri.</p>
+<div class="grid g2">
+<div class="card"><span class="meta">Sep 2023 - sekarang</span><h3>Universitas Dian Nuswantoro, Teknik Informatika</h3><p>Aktif di organisasi dan kepanitiaan, membangun platform web, geocoding, autentikasi multi-role, load balancing, preprocessing data, kriptografi, hingga perencanaan proyek (WBS, Project Charter) dan riset strategi bisnis produk.</p></div>
+<div class="card"><span class="meta">Jul 2020 - Jun 2023</span><h3>MA NU Banat Kudus, Keagamaan</h3><p>Bendahara OSIS, advertiser majalah El-Khoshoh (2022), dan panitia sekaligus penanggung jawab Hari Santri Nasional 2022 atas nama MA NU Banat Kudus.</p></div>
+</div></div></section>
+
+<section id="skills" class="alt"><div class="wrap rv">
+<h2>Keahlian</h2><p class="sub">Perpaduan kemampuan teknis dan soft skill.</p>
+<div class="grid g3">
+<div class="card"><h3>Hard Skills</h3><div class="chips"><span class="chip">Document & Spreadsheet</span><span class="chip">Photo & Video Editing</span><span class="chip">Content Creator</span></div></div>
+<div class="card"><h3>Soft Skills</h3><div class="chips"><span class="chip">Communication</span><span class="chip">Teamwork</span><span class="chip">Time Management</span><span class="chip">Problem Solving</span><span class="chip">Leadership</span><span class="chip">Public Speaking</span></div></div>
+<div class="card"><h3>Software & Tech</h3><div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Laravel</span><span class="chip">Python</span><span class="chip">HTML</span><span class="chip">Streamlit</span><span class="chip">Kaggle</span><span class="chip">MS Office</span><span class="chip">Google Workspace</span><span class="chip">Canva</span><span class="chip">Capcut</span></div></div>
+</div>
+<div class="card" style="margin-top:20px"><span class="meta">Proyek Data Science</span><h3>Prediksi Customer Churn</h3><p>Membangun pipeline prediksi churn pelanggan dengan Random Forest dan Logistic Regression, lalu men-deploy aplikasi web interaktif Streamlit untuk simulasi prediksi real-time.</p></div>
+</div></section>
+
+<section id="ach"><div class="wrap rv">
+<h2>Prestasi</h2><p class="sub">Penghargaan dan pencapaian saya. Tambahkan lewat panel admin.</p>
+<div class="grid g3" id="ach-list"></div>
+</div></section>
+
+<section id="certs" class="alt"><div class="wrap rv">
+<h2>Sertifikat</h2><p class="sub">Klik sertifikat untuk memperbesar.</p>
+<div class="grid g3" id="cert-list"></div>
+<h3 style="margin:36px 0 8px">Sertifikasi Online</h3>
+<div class="chips"><span class="chip">Coursera AI: Exploratory Data Analysis for ML (IBM, 2025)</span><span class="chip">Coursera AI: Supervised ML: Regression (IBM, 2025)</span><span class="chip">Coursera AI: Generative AI and LLMs</span><span class="chip">Coursera DevOps: Python for Data Science, AI & Development</span><span class="chip">Coursera DevOps: CI/CD</span></div>
+</div></section>
+
+<section id="contact"><div class="wrap rv">
+<h2>Kontak</h2><p class="sub">Mari berdiskusi tentang peluang magang, proyek, atau kolaborasi.</p>
+<div class="contact">
+<a class="card" href="mailto:ihdahanum@gmail.com"><span class="ico">✉️</span><div><b>Email</b><br><small>ihdahanum@gmail.com</small></div></a>
+<a class="card" href="https://wa.me/6281226391579" target="_blank" rel="noopener"><span class="ico">📱</span><div><b>WhatsApp</b><br><small>081226391579</small></div></a>
+<a class="card" href="https://www.linkedin.com/in/ihdahanum" target="_blank" rel="noopener"><span class="ico">💼</span><div><b>LinkedIn</b><br><small>in/ihdahanum</small></div></a>
+<div class="card"><span class="ico" style="float:left;margin-right:14px">📍</span><b>Lokasi</b><br><small>Gunungpati, Semarang</small></div>
+</div></div></section>
+
+<footer>© <span id="yr"></span> Ihda Nur Maulidia Hanum · <a href="#admin" style="color:var(--pink)">Admin</a></footer>
+
+<div class="lb" id="lb"><img id="lbi" alt=""></div>
+
+<div id="adm"><div class="panel">
+<div style="display:flex;justify-content:space-between"><b>Panel Admin</b><button class="x" id="close">Tutup ✕</button></div>
+<div id="login"><h3>Masuk</h3><input id="em" type="email" placeholder="Email"><input id="pw" type="password" placeholder="Password"><button class="btn p" id="go">Masuk</button></div>
+<div id="tools" hidden>
+<h3>Profil</h3><textarea id="a-head" rows="2" placeholder="Headline"></textarea><textarea id="a-about" rows="4" placeholder="Tentang saya"></textarea><input id="a-photo" type="file" accept="image/*"><button class="btn p" id="save-prof">Simpan profil</button>
+<h3>Tambah sertifikat</h3><input id="c-title" placeholder="Judul"><input id="c-issuer" placeholder="Penyelenggara"><input id="c-date" placeholder="Tanggal (mis. 14 Juni 2025)"><input id="c-img" type="file" accept="image/*"><button class="btn p" id="add-cert">Tambah</button><div id="c-rows"></div>
+<h3>Tambah prestasi</h3><input id="p-title" placeholder="Judul"><input id="p-big" placeholder="Angka/sorotan (opsional, mis. 35%)"><textarea id="p-desc" rows="2" placeholder="Deskripsi"></textarea><input id="p-img" type="file" accept="image/*"><button class="btn p" id="add-ach">Tambah</button><div id="p-rows"></div>
+<p style="margin-top:16px"><button class="btn o" id="out">Keluar</button></p>
+</div><p id="msg"></p>
+</div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+// ====== ISI DENGAN KREDENSIAL SUPABASE ANDA (anon key aman dipublikasikan) ======
+const SUPABASE_URL = "";
+const SUPABASE_ANON_KEY = "";
+// =================================================================================
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const sb = SUPABASE_URL && window.supabase ? supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+
+let certs = [
+ {title:"Release Party 2025: Web App Exploitation & Defense Tactic",issuer:"DOSCOM Udinus",date:"14 Juni 2025",image_url:"cert-doscom.jpg"},
+ {title:"Career Planning: Skill & Tools, IKIGAI, CV ATS, Interview",issuer:"SmartPath",date:"16 Oktober 2026",image_url:"cert-smartpath.jpg"},
+ {title:"Seminar Nasional Teknik Informatika 2026: Techvolution",issuer:"HMTI Udinus",date:"28 November 2026",image_url:"cert-semnasti.jpg"}];
+let achs = [];
+
+function render(){
+ $("#cert-list").innerHTML = certs.map(c=>`<div class="card cert" data-img="${esc(c.image_url)}"><div class="thumb">${c.image_url?`<img loading="lazy" src="${esc(c.image_url)}" alt="${esc(c.title)}">`:"Sertifikat"}</div><span class="meta">${esc(c.date)}</span><h3>${esc(c.title)}</h3><p>${esc(c.issuer)}</p></div>`).join("");
+ $("#ach-list").innerHTML = !achs.length ? `<div class="card"><div class="thumb">Tempat foto prestasi</div><h3>Prestasi akan tampil di sini</h3><p>Tambahkan lewat panel admin (#admin).</p></div>` : achs.map(a=>`<div class="card ach">${a.image_url?`<div class="thumb"><img loading="lazy" src="${esc(a.image_url)}" alt="${esc(a.title)}"></div>`:""}${a.big?`<div class="num">${esc(a.big)}</div>`:""}<h3>${esc(a.title)}</h3><p>${esc(a.description)}</p></div>`).join("");
+ document.querySelectorAll(".cert").forEach(el=>el.onclick=()=>{if(el.dataset.img){$("#lbi").src=el.dataset.img;$("#lb").classList.add("on")}});
+}
+$("#lb").onclick=()=>$("#lb").classList.remove("on");
+
+async function load(){
+ render(); if(!sb) return;
+ try{
+  const [p,c,a] = await Promise.all([
+   sb.from("profile").select("*").eq("id",1).maybeSingle(),
+   sb.from("certificates").select("*").order("sort",{ascending:true}),
+   sb.from("achievements").select("*").order("sort",{ascending:true})]);
+  if(p.data){ if(p.data.headline)$("#headline").textContent=p.data.headline; if(p.data.about)$("#about-text").textContent=p.data.about; if(p.data.photo_url)$("#photo").src=p.data.photo_url; }
+  if(c.data?.length) certs=[...certs,...c.data];
+  if(a.data?.length) achs=[...achs,...a.data];
+  render(); adminLists();
+ }catch(e){console.warn(e)}
+}
+
+// nav, reveal, counters
+$("#burger").onclick=()=>$("#menu").classList.toggle("open");
+$("#menu").onclick=e=>{if(e.target.tagName==="A")$("#menu").classList.remove("open")};
+$("#yr").textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+const secs=[...document.querySelectorAll("section[id]")], links=[...document.querySelectorAll("#menu a")];
+addEventListener("scroll",()=>{let cur="";secs.forEach(s=>{if(scrollY>=s.offsetTop-120)cur=s.id});links.forEach(l=>l.classList.toggle("on",l.getAttribute("href")==="#"+cur))},{passive:true});
+
+// admin
+const msg=t=>$("#msg").textContent=t;
+function openAdmin(){ if(location.hash==="#admin"){$("#adm").classList.add("on"); checkSession()} }
+addEventListener("hashchange",openAdmin);
+$("#close").onclick=()=>{$("#adm").classList.remove("on");history.replaceState(null,"",location.pathname)};
+async function checkSession(){
+ if(!sb){msg("Isi SUPABASE_URL dan SUPABASE_ANON_KEY di index.html dulu.");return}
+ const {data}=await sb.auth.getSession(); const ok=!!data.session;
+ $("#login").hidden=ok; $("#tools").hidden=!ok; if(ok)adminLists();
+}
+$("#go").onclick=async()=>{const {error}=await sb.auth.signInWithPassword({email:$("#em").value,password:$("#pw").value});msg(error?error.message:"");checkSession()};
+$("#out").onclick=async()=>{await sb.auth.signOut();checkSession()};
+async function upload(file){
+ if(!file) return null; const path=Date.now()+"-"+file.name.replace(/[^\w.-]/g,"_");
+ const {error}=await sb.storage.from("media").upload(path,file); if(error) throw error;
+ return sb.storage.from("media").getPublicUrl(path).data.publicUrl;
+}
+$("#save-prof").onclick=async()=>{try{
+ const row={id:1}; if($("#a-head").value)row.headline=$("#a-head").value; if($("#a-about").value)row.about=$("#a-about").value;
+ const u=await upload($("#a-photo").files[0]); if(u)row.photo_url=u;
+ const {error}=await sb.from("profile").upsert(row); if(error)throw error; msg("Profil tersimpan."); load();
+}catch(e){msg(e.message)}};
+$("#add-cert").onclick=async()=>{try{
+ const u=await upload($("#c-img").files[0]);
+ const {error}=await sb.from("certificates").insert({title:$("#c-title").value,issuer:$("#c-issuer").value,date:$("#c-date").value,image_url:u,sort:Date.now()%1e9});
+ if(error)throw error; msg("Sertifikat ditambahkan."); location.reload();
+}catch(e){msg(e.message)}};
+$("#add-ach").onclick=async()=>{try{
+ const u=await upload($("#p-img").files[0]);
+ const {error}=await sb.from("achievements").insert({title:$("#p-title").value,big:$("#p-big").value,description:$("#p-desc").value,image_url:u,sort:Date.now()%1e9});
+ if(error)throw error; msg("Prestasi ditambahkan."); location.reload();
+}catch(e){msg(e.message)}};
+async function adminLists(){
+ if(!sb||$("#tools").hidden) return;
+ const [c,a]=await Promise.all([sb.from("certificates").select("id,title"),sb.from("achievements").select("id,title")]);
+ const row=(t,x)=>`<div class="row"><span>${esc(x.title)}</span><button class="x" data-t="${t}" data-id="${x.id}">Hapus</button></div>`;
+ $("#c-rows").innerHTML=(c.data||[]).map(x=>row("certificates",x)).join("");
+ $("#p-rows").innerHTML=(a.data||[]).map(x=>row("achievements",x)).join("");
+}
+$("#adm").addEventListener("click",async e=>{const b=e.target.closest("button[data-id]");if(!b||!confirm("Hapus item ini?"))return;
+ const {error}=await sb.from(b.dataset.t).delete().eq("id",b.dataset.id); error?msg(error.message):location.reload()});
+
+load(); openAdmin();
+</script>
+</body>
+</html>
